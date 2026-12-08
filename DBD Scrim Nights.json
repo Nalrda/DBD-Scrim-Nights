@@ -1,6 +1,6 @@
 {
-  "Name": "DBD Scrim Nights Balance v1.1",
-  "Version": 1795190105,
+  "Name": "DBD Scrim Nights Balance v1.2",
+  "Version": 1796769600,
   "MaxPerkRepetition": 1,
   "GlobalNotes": "",
   "Tiers": [
@@ -178,7 +178,10 @@
         "293",
         "257",
         "241",
-        "242"
+        "242",
+        "321",
+        "322",
+        "323"
       ],
       "SurvivorComboPerkBans": [
         [
@@ -3735,6 +3738,87 @@
         5
       ],
       "KillerOfferings": [
+        5
+      ]
+    },
+    {
+      "Name": "The Terrifier",
+      "KillerNotes": "",
+      "IsDisabled": false,
+      "Map": [
+        "54"
+      ],
+      "BalanceTiers": [
+        0,
+        3
+      ],
+      "SurvivorBalanceTiers": [
+        0,
+        3,
+        6
+      ],
+      "AntiFacecampPermitted": false,
+      "KillerIndvPerkBans": [
+        "140",
+        "199",
+        "231"
+      ],
+      "KillerComboPerkBans": [],
+      "SurvivorIndvPerkBans": [],
+      "SurvivorComboPerkBans": [],
+      "SurvivorWhitelistedPerks": [],
+      "SurvivorWhitelistedComboPerks": [],
+      "KillerWhitelistedPerks": [],
+      "KillerWhitelistedComboPerks": [],
+      "AddonTiersBanned": [],
+      "IndividualAddonBans": [
+        889,
+        892,
+        895
+      ],
+      "ItemWhitelist": [
+        0,
+        5,
+        28
+      ],
+      "AddonWhitelist": {
+        "Firecracker": {
+          "Addons": []
+        },
+        "Flashlight": {
+          "Addons": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "Med-Kit": {
+          "Addons": []
+        },
+        "Toolbox": {
+          "Addons": []
+        },
+        "Key": {
+          "Addons": []
+        },
+        "Map": {
+          "Addons": [
+            1,
+            2
+          ]
+        },
+        "Fog Vial": {
+          "Addons": []
+        }
+      },
+      "SurvivorOfferings": [
+        2,
+        5
+      ],
+      "KillerOfferings": [
+        0,
+        1,
         5
       ]
     }
