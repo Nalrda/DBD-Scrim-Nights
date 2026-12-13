@@ -1,0 +1,24 @@
+name: Balance checks
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate balance and list changes
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if git show "$BEFORE:DBD Scrim Nights.json" > "$RUNNER_TEMP/previous.json" 2>/dev/null; then
+            node validate.mjs "$RUNNER_TEMP/previous.json" >> "$GITHUB_STEP_SUMMARY"
+          else
+            node validate.mjs >> "$GITHUB_STEP_SUMMARY"
+          fi
